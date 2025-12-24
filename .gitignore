@@ -1,0 +1,11 @@
+node_modules
+logs
+package-lock.json
+build
+storage/*
+.env
+*.zip
+*.exe
+/.vscode
+/.vs
+config/config.json
